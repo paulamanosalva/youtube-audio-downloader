@@ -62,3 +62,5 @@ The script will:
 - Normalize the volume with loudnorm.
 
 - Save the final files in the current folder.
+
+### I did this for my DJ girlfriend, feel free to fork/download this
